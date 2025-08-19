@@ -1,0 +1,49 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+body{
+    background: #29511c;
+}
+
+.title{
+    color: white;
+    font-size: 2.5rem;
+}
+
+.card{
+    width: 220px;
+    height: 305px;
+    background-color: white;
+    border: 1px solid #000;
+    border-radius: 12px;
+    margin: 0 auto;
+    font-size: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card::before, .card::after{
+    position: absolute;
+    font-size: 60px;
+}
+
+.card::before {
+    content: attr(data-type);
+    top: 10px;
+    left: 10px;
+}
+
+.card::after {
+    content: attr(data-type);
+    bottom: 10px;
+    right: 10px;
+    transform: rotate(180deg);
+}
+
+.spade, .club {
+    color: black;
+}
+
+.heart, .diamond {
+    color: red;
+}
